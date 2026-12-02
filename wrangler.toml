@@ -1,0 +1,22 @@
+name = "life-bridge-api"
+main = "worker/index.ts"
+compatibility_date = "2026-12-02"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+APP_ENV = "development"
+ALLOWED_ORIGIN = "http://localhost:5173"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "life-bridge"
+database_id = "REPLACE_WITH_CLOUDFLARE_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[ai]
+binding = "AI"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
